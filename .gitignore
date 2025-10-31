@@ -2,3 +2,5 @@ dist
 *.pyc
 *.ipynb_checkpoints
 jupyter_summarytools.egg-info
+
+.venv
